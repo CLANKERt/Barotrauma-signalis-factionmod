@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OutpostGenerationParameters>
+
+  <!-- Eusan City Outpost -->
+  <OutpostConfig
+      identifier="eusan_cityoutpost"
+      replaceinradiation="none"
+      totalmodulecount="10"
+      minhallwaylength="200"
+      allowedlocationtypes="eusan_city"
+      spawncrewinsideoutpost="true">
+
+    <modulecount flag="Airlock" count="1" />
+    <modulecount flag="EngineeringModule" count="1" />
+    <modulecount flag="AdminModule" count="1" />
+    <modulecount flag="CrewModule" count="1" />
+    <modulecount flag="MedicalModule" count="1" />
+    <modulecount flag="ResearchModule" count="1" />
+    <modulecount flag="ResidentialModuleMain" count="1" />
+    <modulecount flag="SecurityModule" count="1" />
+    <modulecount flag="ArmoryModule" count="1" />
+    <modulecount flag="OptionalModule" probability="0.3" count="1" />
+
+    <NPCs>
+      <NPC from="eusan_outpostnpcs" identifier="eusan_manager" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_security" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_doctor" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_engineer" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_mech" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_merchant" faction="eusan" />
+    </NPCs>
+  </OutpostConfig>
+
+  <!-- Eusan Military Outpost -->
+  <OutpostConfig
+      identifier="eusan_militaryoutpost"
+      replaceinradiation="none"
+      totalmodulecount="8"
+      minhallwaylength="200"
+      allowedlocationtypes="eusan_military"
+      spawncrewinsideoutpost="true">
+
+    <modulecount flag="Airlock" count="1" />
+    <modulecount flag="EngineeringModule" count="1" />
+    <modulecount flag="AdminModule" count="1" />
+    <modulecount flag="SecCrewModule" count="1" />
+    <modulecount flag="SecurityModule" count="1" />
+    <modulecount flag="MedicalModule" count="1" />
+    <modulecount flag="ArmoryModule" count="1" />
+    <modulecount flag="OptionalModule" probability="0.3" count="1" />
+
+    <NPCs>
+      <NPC from="eusan_outpostnpcs" identifier="eusan_manager" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_security" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_security" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_engineer" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_mech" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_merchant" faction="eusan" />
+    </NPCs>
+  </OutpostConfig>
+
+  <!-- Eusan Research Outpost -->
+  <OutpostConfig
+      identifier="eusan_researchoutpost"
+      replaceinradiation="none"
+      totalmodulecount="8"
+      minhallwaylength="200"
+      allowedlocationtypes="eusan_research"
+      spawncrewinsideoutpost="true">
+
+    <modulecount flag="Airlock" count="1" />
+    <modulecount flag="EngineeringModule" count="1" />
+    <modulecount flag="AdminModule" count="1" />
+    <modulecount flag="CrewModule" count="1" />
+    <modulecount flag="MedicalModule" count="1" />
+    <modulecount flag="ResearchModule" count="2" />
+    <modulecount flag="OptionalModule" probability="0.3" count="1" />
+
+    <NPCs>
+      <NPC from="eusan_outpostnpcs" identifier="eusan_manager" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_security" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_doctor" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_engineer" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_mech" faction="eusan" />
+      <NPC from="eusan_outpostnpcs" identifier="eusan_merchant" faction="eusan" />
+    </NPCs>
+  </OutpostConfig>
+
+</OutpostGenerationParameters>

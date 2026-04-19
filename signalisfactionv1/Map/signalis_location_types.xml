@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LocationTypes>
+
+  <!-- Eusan City Outpost -->
+  <Outpost
+      identifier="eusan_city"
+      namefile="%ModDir%/Map/signalis_outpost_names.txt"
+      faction="eusan"
+      outposttype="eusan_cityoutpost"
+      commonnessperzone="1:3.0, 2:2.0, 3:1.0"
+      allowasbiomegate="false">
+    <Description>Eusan City Outpost</Description>
+    <Symbol texture="%ModDir%/UI/outpostfac.png" sourcerect="0,0,128,128" />
+    <Portrait texture="%ModDir%/UI/signalisbackground.png" premultiplyalpha="false" />
+    <Store
+    initialbalance="20000"
+    sellpricemodifier="0.5"
+    requestgoodpricemodifier="2"
+    maxreputationmodifier="0.3"
+    dailyspecialpricemodifier="0.8"
+    pricemodifierrange="10" />
+  </Outpost>
+
+  <!-- Eusan Military Outpost -->
+  <Outpost
+      identifier="eusan_military"
+      namefile="%ModDir%/Map/signalis_outpost_names.txt"
+      faction="eusan"
+      outposttype="eusan_militaryoutpost"
+      commonnessperzone="1:3.0, 2:3.0, 3:2.0"
+      allowasbiomegate="false">
+    <Description>Eusan Military Outpost</Description>
+    <Symbol texture="%ModDir%/UI/outpostfac.png" sourcerect="0,0,128,128" />
+    <Portrait texture="%ModDir%/UI/signalisbackground.png" premultiplyalpha="false" />
+    <Store
+    initialbalance="20000"
+    sellpricemodifier="0.5"
+    requestgoodpricemodifier="2"
+    maxreputationmodifier="0.3"
+    dailyspecialpricemodifier="0.8"
+    pricemodifierrange="10" />
+  </Outpost>
+
+  <!-- Eusan Research Outpost -->
+  <Outpost
+      identifier="eusan_research"
+      namefile="%ModDir%/Map/signalis_outpost_names.txt"
+      faction="eusan"
+      outposttype="eusan_researchoutpost"
+      commonnessperzone="1:2.0, 2:2.0, 3:2.0"
+      allowasbiomegate="false">
+    <Description>Eusan Research Outpost</Description>
+    <Symbol texture="%ModDir%/UI/outpostfac.png" sourcerect="0,0,128,128" />
+    <Portrait texture="%ModDir%/UI/signalisbackground.png" premultiplyalpha="false" />
+    <Store
+    initialbalance="20000"
+    sellpricemodifier="0.5"
+    requestgoodpricemodifier="2"
+    maxreputationmodifier="0.3"
+    dailyspecialpricemodifier="0.8"
+    pricemodifierrange="10" />
+  </Outpost>
+
+</LocationTypes>

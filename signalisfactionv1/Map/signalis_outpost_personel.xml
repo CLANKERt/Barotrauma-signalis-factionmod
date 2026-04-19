@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NPCSets>
+
+  <!-- ─────────────────────────────── -->
+  <!--     EUSAN OUTPOST NPC SET       -->
+  <!-- ─────────────────────────────── -->
+
+  <NPCSet identifier="eusan_outpostnpcs">
+
+    <!-- Station Manager -->
+    <NPC identifier="eusan_manager"
+         faction="eusan"
+         job="outpostmanager"
+         spawnpointtags="admin"
+         behavior="StayInHull"
+         preferredoutpostmoduletypes="admin,adminmodule">
+      <ItemSet commonness="1">
+        <Item identifier="gestaltpatrolclothes" equip="true" />
+        <Item identifier="gestaltofficer" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="revolver" equip="false">
+          <Item identifier="revolverround" amount="6" />
+        </Item>
+      </ItemSet>
+    </NPC>
+
+    <!-- Security Officer -->
+    <NPC identifier="eusan_security"
+         faction="eusan"
+         job="outpostsecurityofficer"
+         spawnpointtags="security"
+         behavior="Patrol">
+      <ItemSet commonness="1">
+        <Item identifier="gestaltsecurity" equip="true" />
+        <Item identifier="gestaltberet" equip="true" />
+        <Item identifier="gestaltcap" equip="true" />
+        <Item identifier="idcard" equip="true" tags="id_outpostsecurity" />
+        <Item identifier="stunbaton">
+          <Item identifier="batterycell" infinite="true" />
+        </Item>
+        <Item identifier="revolver">
+          <Item identifier="revolverround" amount="6" infinite="true" />
+        </Item>
+        <Item identifier="divingknife" />
+        <Item identifier="bodyarmor" equip="true" />
+      </ItemSet>
+    </NPC>
+
+    <!-- Doctor / Medical Staff -->
+    <NPC identifier="eusan_doctor"
+         faction="eusan"
+         job="medicaldoctor"
+         spawnpointtags="medical"
+         behavior="StayInHull"
+         moduleflags="MedicalModule"
+         campaigninteractiontype="MedicalClinic">
+      <ItemSet commonness="1">
+        <Item identifier="gestaltmedic" equip="true" />
+        <Item identifier="gestaltberet" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="antibloodloss1" />
+        <Item identifier="antidama1" />
+      </ItemSet>
+    </NPC>
+
+    <!-- Engineer -->
+    <NPC identifier="eusan_engineer"
+         faction="eusan"
+         job="engineer"
+         spawnpointtags="engineeringreactor"
+         behavior="Passive"
+         preferredoutpostmoduletypes="engineeringmodule">
+      <ItemSet commonness="1">
+        <Item identifier="gestaltengineer" equip="true" />
+        <Item identifier="gestaltcap" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="wrench" />
+        <Item identifier="screwdriver" />
+      </ItemSet>
+    </NPC>
+
+    <!-- Mechanic -->
+    <NPC identifier="eusan_mech"
+         faction="eusan"
+         job="mechanic"
+         spawnpointtags="engineeringreactor"
+         behavior="Passive"
+         preferredoutpostmoduletypes="engineeringmodule">
+      <ItemSet commonness="1">
+        <Item identifier="gestaltmech" equip="true" />
+        <Item identifier="gestaltcap" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="wrench" />
+        <Item identifier="screwdriver" />
+      </ItemSet>
+    </NPC>
+
+    <!-- Merchant / Quartermaster -->
+    <NPC identifier="eusan_merchant"
+         faction="eusan"
+         job="watchman"
+         spawnpointtags="shop"
+         campaigninteractiontype="Store"
+         behavior="StayInHull">
+      <ItemSet commonness="1">
+        <Item identifier="gestaltpatrolclothes" equip="true" />
+        <Item identifier="gestaltcap" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="revolver">
+          <Item identifier="revolverround" amount="6" />
+        </Item>
+      </ItemSet>
+    </NPC>
+
+  </NPCSet>
+
+</NPCSets>

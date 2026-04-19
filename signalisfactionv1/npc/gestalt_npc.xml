@@ -1,0 +1,35 @@
+<npcset identifier="gestaltnpc">
+  <npc identifier="gestaltcpt" job="captain" moduleflags="none" behavior="Patrol" healthmultiplier="0.5" aimspeed="0.8" aimaccuracy="0.3">
+    <ItemSet commonness="1">
+      <Item identifier="idcard" equip="true" showpreview="false" />
+      <Item identifier="cptgestalt2" equip="true" />
+      <Item identifier="gestaltofficer" equip="true" />
+      <Item identifier="headset" equip="true" showpreview="false" />
+      <Item identifier="revolver" equip="false">
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+      </Item>
+      <Item identifier="captainspipe" equip="false" />
+    </ItemSet>
+  </npc>
+  <npc identifier="gestaltg" job="securityofficer" moduleflags="none" behavior="Patrol" healthmultiplier="1.1" aimspeed="0.8" aimaccuracy="0.7">
+    <ItemSet commonness="1">
+      <Item identifier="idcard" equip="true" showpreview="false" />
+      <Item identifier="gestaltpatrolclothes" equip="true" />
+      <Item identifier="gestaltberet" equip="true" />
+      <Item identifier="headset" equip="true" showpreview="false" />
+      <Item identifier="revolver" equip="false">
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+      </Item>
+    </ItemSet>
+  </npc>
+</npcset>

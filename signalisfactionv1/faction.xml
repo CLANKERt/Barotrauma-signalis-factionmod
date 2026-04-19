@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+  <Faction identifier="eusan"
+           initialreputation="0"
+           minreputation="-100"
+           maxreputation="100"
+           menuorder="3"
+           opposingfaction="">
+    <Icon name="signalis icon" texture="%ModDir%/UI/uiicon.png" />
+    <Portrait name="signalis background" texture="%ModDir%/UI/signalisbackground.png" />
+  </Faction>
+</Factions>

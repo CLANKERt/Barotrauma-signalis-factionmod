@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Structures>
+
+  <!-- 441x720 vertical posters -->
+  <Structure name="Eusan Poster - ARA" identifier="poster_ara" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/ara.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Blockwart" identifier="poster_blockwart" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/blockwart.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Buyan" identifier="poster_buyan" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/buyan.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Den" identifier="poster_den" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/den.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - EULR" identifier="poster_eulr" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/eulr.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Falke" identifier="poster_falke" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/falke.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Führen" identifier="poster_fuhren" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/fuhren.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Heimat" identifier="poster_heimat" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/heimat.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - KITEZH" identifier="poster_kitezh" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/kitezh.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - MYNAH" identifier="poster_mynah" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/mynah.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Regel 6" identifier="poster_regel6" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/regel6.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Rotfront" identifier="poster_rotfront" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/rotfront.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Storch" identifier="poster_storch" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/storch.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Vineta" identifier="poster_vineta" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/vineta.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Zusammen" identifier="poster_zusammen" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/zusammen.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,441,720" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+
+  <!-- 954x475 horizontal posters -->
+  <Structure name="Eusan Poster - Cannons" identifier="poster_cannons" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/cannons.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,954,475" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Penrose" identifier="poster_penrose" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/penrose.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,954,475" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+  <Structure name="Eusan Poster - Star" identifier="poster_star" category="Eusan Posters" scale="0.5">
+    <Sprite texture="%ModDir%/Texture/Posters/star.png" depth="0.845" premultiplyalpha="false" sourcerect="0,0,954,475" origin="0.5,0.5" resizehorizontal="true" resizevertical="true" />
+  </Structure>
+
+</Structures>

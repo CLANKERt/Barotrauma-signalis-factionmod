@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Structures>
+
+  <!-- Signalis bulkhead door -->
+  <Structure name="Signalis Door"
+             identifier="signalis_door"
+             category="Eusan Structures"
+             scale="0.250"
+             canbeselected="true"
+             canbepicked="false"
+             allowattachitems="true">
+
+    <Sprite
+        texture="%ModDir%/texture/Structures/signalis_door.png"
+        depth="0.8"
+        premultiplyalpha="false"
+        sourcerect="0,0,768,777"
+        origin="0.5,0.5"
+        resizehorizontal="false"
+        resizevertical="false" />
+
+  </Structure>
+
+  <!-- Signalis Storage Chest -->
+  <Structure name="Signalis Chest"
+             identifier="signalis_chest"
+             category="Eusan Structures"
+             scale="0.1"
+             canbeselected="true"
+             canbepicked="false"
+             allowattachitems="true">
+    <Sprite
+        texture="%ModDir%/Texture/Structures/signalis_chest.png"
+        depth="0.85"
+        premultiplyalpha="false"
+        sourcerect="0,0,752,443"
+        origin="0.5,0.5"
+        resizehorizontal="false"
+        resizevertical="false" />
+  </Structure>
+
+  <!-- Signalis Locker -->
+  <Structure name="Signalis Locker"
+             identifier="signalis_locker"
+             category="Eusan Structures"
+             scale="0.4"
+             canbeselected="true"
+             canbepicked="false"
+             allowattachitems="true">
+    <Sprite
+        texture="%ModDir%/Texture/Structures/signalis_locker.png"
+        depth="0.85"
+        premultiplyalpha="false"
+        sourcerect="0,0,125,501"
+        origin="0.5,0.5"
+        resizehorizontal="false"
+        resizevertical="false" />
+  </Structure>
+
+  <!-- Signalis music player -->
+  <Structure name="Signalis kassete player"
+             identifier="signalis_musicplayer"
+             category="Eusan Structures"
+             scale="0.1"
+             canbeselected="true"
+             canbepicked="false"
+             allowattachitems="true">
+    <Sprite
+        texture="%ModDir%/Texture/Structures/signalis_musicplayer.png"
+        depth="0.85"
+        premultiplyalpha="false"
+        sourcerect="0,0,330,90"
+        origin="0.5,0.5"
+        resizehorizontal="false"
+        resizevertical="false" />
+  </Structure>
+
+  <!-- Signalis flag stand -->
+  <Structure name="Signalis flag"
+             identifier="signalis_flag"
+             category="Eusan Structures"
+             scale="0.2"
+             canbeselected="true"
+             canbepicked="false"
+             allowattachitems="true">
+    <Sprite
+        texture="%ModDir%/Texture/Structures/signalis_flag.png"
+        depth="0.85"
+        premultiplyalpha="false"
+        sourcerect="0,0,171,973"
+        origin="0.5,0.5"
+        resizehorizontal="false"
+        resizevertical="false" />
+  </Structure>
+
+
+  <!-- Signalis bookshelf -->
+  <Structure name="Signalis bookshelf"
+             identifier="signalis_shelf"
+             category="Eusan Structures"
+             scale="0.2"
+             canbeselected="true"
+             canbepicked="false"
+             allowattachitems="true">
+    <Sprite
+        texture="%ModDir%/Texture/Structures/signalis_bookshelf.png"
+        depth="0.85"
+        premultiplyalpha="false"
+        sourcerect="0,0,768,742"
+        origin="0.5,0.5"
+        resizehorizontal="false"
+        resizevertical="false" />
+  </Structure>
+
+
+  <!-- Signalis painting -->
+  <Structure name="Signalis painting"
+             identifier="signalis_painting"
+             category="Eusan Structures"
+             scale="0.2"
+             canbeselected="true"
+             canbepicked="false"
+             allowattachitems="true">
+    <Sprite
+        texture="%ModDir%/Texture/Structures/signalis_painting.png"
+        depth="0.85"
+        premultiplyalpha="false"
+        sourcerect="0,0,1173,718"
+        origin="0.5,0.5"
+        resizehorizontal="false"
+        resizevertical="false" />
+  </Structure>
+
+  <!-- Signalis pc -->
+  <Structure name="Signalis pc"
+             identifier="signalis_pc"
+             category="Eusan Structures"
+             scale="0.2"
+             canbeselected="true"
+             canbepicked="false"
+             allowattachitems="true">
+    <Sprite
+        texture="%ModDir%/Texture/Structures/signalis_pcfront.png"
+        depth="0.85"
+        premultiplyalpha="false"
+        sourcerect="0,0,699,765"
+        origin="0.5,0.5"
+        resizehorizontal="false"
+        resizevertical="false" />
+  </Structure>
+
+</Structures>

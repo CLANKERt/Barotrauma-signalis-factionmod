@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="Eusan Nation" modversion="1.0.2" corepackage="False" gameversion="1.10.7.2">
+  <Factions file="%ModDir%/faction.xml" />
+  <Text file="%ModDir%/Descriptions.xml" />
+  <NPCSets file="%ModDir%/npc/gestalt_npc.xml" />
+  <NPCSets file="%ModDir%/Map/signalis_outpost_personel.xml" />
+  <Item file="%ModDir%/Jobgear/gestaltclothes/gestaltclothes.xml" />
+  <OutpostConfig file="%ModDir%/Map/signalis_generation.xml" />
+  <LocationTypes file="%ModDir%/Map/signalis_location_types.xml" />
+  <Other file="%ModDir%/Map/signalis_outpost_names.txt" />
+  <Structure file="%ModDir%/Texture/Posters/eposters.xml" />
+  <Structure file="%ModDir%/texture/structures/structures.xml" />
+  <OutpostModule file="%ModDir%/adminmodule_eusan.sub" />
+</contentpackage>
